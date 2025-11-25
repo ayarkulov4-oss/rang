@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vazifa</title>
+</head>
+
+<body>
+    <!-- 1 - chi zadaniya -->
+    <!-- <button id="hideBtn">Hide</button>
+<button id="showBtn">Show</button>
+
+<h1 id="change">Lorem ipsum dolor sit amet.</h1>
+
+<script>
+    const text = document.getElementById("change");
+    const hideBtn = document.getElementById("hideBtn");
+    const showBtn = document.getElementById("showBtn");
+
+    hideBtn.addEventListener("click", function () {
+        text.style.display = "none";   // Yashirish
+    });
+
+    showBtn.addEventListener("click", function () {
+        text.style.display = "block";  // Ko‘rsatish
+    });
+</script> -->
+
+
+    <!-- 2- zadaniya  -->
+    <!-- <button id="changeBtn" class="btn">Change</button>
+<img src="https://avatars.mds.yandex.net/i?id=2d9cd1b81a6a82615260a9e63af1931c_l-4268599-images-thumbs&n=13" id="image" width="250">
+<style>
+    .btn {
+    background: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #45a049;
+    transform: scale(1.06);
+}
+</style>
+<script>
+    const btn = document.getElementById("changeBtn");
+    const img = document.getElementById("image");
+
+    const images = ["https://animetv-jp.net/wp-content/uploads/2024/05/FpvApMkaUAADMmq.jpeg", "https://i.pinimg.com/originals/9c/d2/77/9cd277d045ae4f8a76b0d4019b467b92.jpg", "https://wallpapers.com/images/hd/intense-anime-soccer-player-3xt4h51xn0h0ecq7.jpg", "https://wallpapers.com/images/hd/determined-blue-eyed-anime-character-chmleq80xzjrlrwp.jpg"];
+    let index = 0;
+
+    btn.addEventListener("click", function () {
+        index++;                  
+        if (index >= images.length) {
+            index = 0;            
+        }
+        img.src = images[index];     
+    });
+    
+</script> -->
+
+    <!-- 3- zadaniya -->
+
+    <!-- <div>Lorem ipsum dolor sit amet.</div>
+<div>Quasi cupiditate impedit odio laboriosam!</div>
+<div>Aliquid veritatis optio blanditiis non?</div>
+
+<script>
+    const divs = document.querySelectorAll("div");
+
+    divs.forEach(div => {
+        div.style.background = "black";
+        div.style.color = "white";
+        div.style.padding = "15px";
+        div.style.margin = "5px 0";
+        div.style.fontSize = "20px";
+        div.style.border = "1px solid white";
+    });
+</script> -->
+
+    <!-- 4- zadaniya -->
+
+    <button id="restart">Restart</button>
+
+    <table>
+        <tr>
+            <td class="numbers">1</td>
+            <td class="numbers">2</td>
+            <td class="numbers">3</td>
+        </tr>
+        <tr>
+            <td class="numbers">4</td>
+            <td class="numbers">5</td>
+            <td class="numbers">6</td>
+        </tr>
+        <tr>
+            <td class="numbers">7</td>
+            <td class="numbers">8</td>
+            <td class="numbers">9</td>
+        </tr>
+    </table>
+    <style>
+        .numbers {
+            border: 1px solid black;
+            font-size: 24px;
+            padding: 20px;
+            background-color: aquamarine;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .active {
+            background-color: rgb(22, 185, 7) !important;
+            color: white !important;
+        }
+    </style>
+    <script>
+        let cells = document.querySelectorAll(".numbers");
+        let restartBtn = document.getElementById("restart");
+
+        cells.forEach(cell => {
+            cell.addEventListener("click", function () {
+                cell.classList.toggle("active");
+            });
+        });
+
+        restartBtn.addEventListener("click", function () {
+            cells.forEach(cell => {
+                cell.classList.remove("active");
+            });
+        });
+    </script>
+
+
+</body>
+
+</html>
